@@ -1,53 +1,45 @@
 # Karthik Pedavegi
 
-**Computer Science & Engineering (AI) Student · Aspiring AI Engineer**
+**AI Software Engineering · Backend Systems · Generative AI**
 
-I build software projects at the intersection of **backend engineering, applied AI, and developer tooling**. My current focus is strengthening computer science fundamentals while developing practical systems with Python, FastAPI, React, and modern AI infrastructure.
+Computer Science and Engineering (AI) student at Parul University, building software projects across backend engineering and applied AI. Interested in designing reliable APIs, document-intelligence workflows, and systems that coordinate AI-powered tasks.
 
-- **Currently learning:** Data Structures & Algorithms (C++), Python, machine learning, and system design
-- **Core CS:** OOP, DBMS, operating systems, and computer networks
-- **Engineering interests:** AI agents, retrieval-augmented generation (RAG), workflow orchestration, APIs, and distributed systems
-- **University:** Parul University
+## Engineering focus
 
-## Selected Projects
+- **Backend:** Python, FastAPI, REST APIs, Node.js, Express
+- **AI applications:** LLM integration, retrieval-augmented generation (RAG), OCR, document processing, AI agents
+- **Frontend:** React, TypeScript, JavaScript, Vite
+- **Data and infrastructure:** PostgreSQL, SQLite, Docker, Git, Linux
+- **Computer science:** C++, data structures and algorithms, OOP, DBMS, operating systems, computer networks
+
+## Selected projects
 
 ### [ORKA — Autonomous AI Execution Platform](https://github.com/Karthhikk18/Orka)
-An evolving project exploring workflow execution, AI-agent orchestration, model routing, memory, and event-driven architecture.
+An evolving platform exploring workflow definition, compilation, execution, agent orchestration, memory interfaces, and workflow observability.
 
-**Focus:** Python · FastAPI · Workflow systems · AI agents · Distributed systems
+**Repository focus:** Python · FastAPI · Workflow DSL · Agent orchestration · Event handling
 
 ### [AI Study Buddy](https://github.com/Karthhikk18/AI-driven-Study--Buddy)
-A full-stack study application designed to help learners work with their own study material through document processing and AI-assisted learning tools.
+A learning application with document processing, OCR-related modules, AI chat, retrieval components, and study-oriented frontend pages.
 
-**Focus:** Python · React · TypeScript · RAG · OCR · Document processing
+**Repository focus:** Python · React · TypeScript · OCR · RAG components
 
 ### [API Corner](https://github.com/Karthhikk18/api-corner)
-A developer-oriented API marketplace and playground for exploring and testing API endpoints.
+A React and Express API marketplace with an API directory, authentication, and example endpoints, including simulated public APIs.
 
-**Focus:** React · Node.js · Express · API design
+**Repository focus:** React · Node.js · Express · JWT · API design
 
 ### [AI ROI Performance Analyzer](https://github.com/Karthhikk18/ai_roi-performance-analyzer)
-A project focused on comparing AI predictions with real-world outcomes and tracking business impact.
+An early-stage full-stack application with a FastAPI prediction endpoint, ROI calculation, SQLAlchemy persistence, and a React dashboard.
 
-**Focus:** Python · FastAPI · Machine learning · Performance metrics
+**Repository focus:** Python · FastAPI · SQLAlchemy · React · Data visualization
 
-## Technical Skills
+## Current development priorities
 
-| Area | Technologies |
-|---|---|
-| Languages | C++, Python, Java, C, JavaScript, SQL |
-| AI / ML | Machine Learning, RAG, OCR, Vector Search, AI Agents |
-| Backend | FastAPI, REST APIs, Node.js, Express |
-| Frontend | React, TypeScript, Vite, HTML, CSS |
-| Data | PostgreSQL, SQLite |
-| Tools | Git, GitHub, VS Code, Linux |
-
-## Current Priorities
-
-1. Improve problem-solving and DSA fundamentals.
-2. Build a stronger understanding of core computer science subjects.
-3. Develop and document reliable, testable AI-powered applications.
-4. Learn system design and production engineering practices.
+1. Strengthen problem-solving and core computer science fundamentals.
+2. Improve backend API design, validation, persistence, and testing.
+3. Build reliable AI application workflows and document their architecture.
+4. Make projects reproducible through clear setup instructions and automated checks.
 
 ## Connect
 
@@ -56,4 +48,4 @@ A project focused on comparing AI predictions with real-world outcomes and track
 
 ---
 
-*Learn · Build · Test · Iterate*
+*Design carefully. Build incrementally. Test what you claim.*
