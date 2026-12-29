@@ -1,109 +1,59 @@
-Hi, I’m Karthik 👋
+# Karthik Pedavegi
 
-B.Tech CSE (AI) Student | Aspiring AI Engineer
+**Computer Science student | Python, C++, backend development and applied AI**
 
-I’m a Computer Science student at Parul University focused on building strong software engineering fundamentals and practical AI systems.
+I am a Computer Science and Engineering student at Parul University. I build projects to get better at backend development, working with data, and applying machine learning and language models to practical problems.
 
-Currently working on Data Structures & Algorithms, Python, Machine Learning, backend development, and AI-powered applications.
+Most of my work so far has involved Python APIs, React interfaces, document processing, and experiments with workflow automation. I am currently improving my foundations in data structures, algorithms, databases, operating systems, and software design.
 
-⸻
+## Technical skills
 
-🚀 What I’m Working On
+- **Languages:** Python, C++, JavaScript, TypeScript, SQL
+- **Backend:** FastAPI, Flask, Node.js, Express, REST APIs
+- **Frontend:** React, Vite, HTML, CSS, Tailwind CSS
+- **AI and data:** LLM APIs, retrieval-augmented generation (RAG), OCR, document parsing, embeddings, machine learning
+- **Databases:** PostgreSQL, SQLite, MongoDB
+- **Tools:** Git, GitHub, Docker, Linux, VS Code
 
-* 🧠 Strengthening DSA & problem-solving with Python
-* 🤖 Learning Machine Learning & AI fundamentals
-* ⚙️ Building AI-powered projects with Python and FastAPI
-* 💻 Improving Core CS fundamentals — DBMS, OS, OOPs, and Computer Networks
-* 🔧 Learning to design and build scalable software systems
-* 📚 Practicing consistently through coding problems and projects
+## Projects
 
-⸻
+### ORKA — workflow execution platform
+[Repository](https://github.com/Karthhikk18/Orka)
 
-🛠️ Tech Stack
+A work-in-progress project exploring how a user-defined workflow can be compiled, checked, executed, and inspected. The codebase includes a FastAPI service, a workflow DSL and compiler, agent orchestration modules, and memory interfaces.
 
-Languages
+**Stack:** Python, FastAPI, SQLModel, React, workflow DSL
 
-Python C C++ Java SQL
+### AI Study Buddy
+[Repository](https://github.com/Karthhikk18/AI-driven-Study--Buddy)
 
-AI / Machine Learning
+A study application I am building around document handling and learning tools. The repository includes file parsing and OCR modules, chat and quiz APIs, retrieval components, and a React/TypeScript interface.
 
-Machine Learning Generative AI RAG OCR Vector Databases
+**Stack:** Python, React, TypeScript, OCR, RAG components
 
-Backend
+### API Corner
+[Repository](https://github.com/Karthhikk18/api-corner)
 
-Python FastAPI REST APIs PostgreSQL
+A small API marketplace and playground built with React and Express. It has an API directory, account login and signup, and sample endpoints for trying request and response flows. Some public endpoints return mock data rather than connecting to live services.
 
-Frontend
+**Stack:** React, Node.js, Express, JWT
 
-HTML CSS JavaScript React Vite Tailwind CSS
+### AI ROI Performance Analyzer
+[Repository](https://github.com/Karthhikk18/ai_roi-performance-analyzer)
 
-Tools & Platforms
+An early-stage application for recording cost and benefit values and calculating return on investment. It includes a FastAPI backend, SQLAlchemy models, prediction routes, and a React frontend.
 
-Git GitHub VS Code Linux
+**Stack:** Python, FastAPI, SQLAlchemy, React, SQLite
 
-⸻
+## What I am working on
 
-📌 Featured Projects
+- Practising data structures and algorithms in C++.
+- Improving Python, SQL, API design, and backend testing.
+- Learning how to build and evaluate retrieval-based applications.
+- Making my projects easier to install, test, and understand.
 
-🤖 AI-Powered Study Buddy
+## Contact
 
-An AI-driven learning platform designed to help students understand and interact with their study material.
+- [LinkedIn](https://www.linkedin.com/in/karthik-pedavegi-61b96a361)
+- [GitHub](https://github.com/Karthhikk18)
 
-Focus: OCR, document processing, AI chat, quizzes, flashcards, and personalized learning.
-
-Tech: Python · FastAPI · React · PostgreSQL · OCR · AI
-
-⸻
-
-⚡ ORKA — Autonomous AI Execution Platform
-
-An architecture for building and executing intelligent workflows using AI agents, workflow orchestration, memory, model routing, and event-driven systems.
-
-Focus: AI Agents · Workflow Automation · Model Routing · Memory · Distributed Systems
-
-Tech: Python · FastAPI · React · PostgreSQL · Kafka · Temporal · Neo4j · Qdrant
-
-⸻
-
-📊 AI ROI Performance Analyzer
-
-An AI-powered application for analyzing business/project performance and generating actionable insights from data.
-
-Tech: Python · FastAPI · React · Machine Learning
-
-⸻
-
-🧩 Core CS
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Database Management Systems
-* Operating Systems
-* Computer Networks
-* Software Engineering
-* System Design — Learning
-
-⸻
-
-🎯 Current Goal
-
-Build strong foundations in DSA + Core CS + AI/ML + Software Engineering and become capable of designing and building production-quality AI systems.
-
-Long-term: AI Engineer / AI Software Engineer
-
-⸻
-
-📈 GitHub Activity
-
-I’m actively building projects, solving coding problems, and documenting what I learn.
-
-⸻
-
-📫 Connect With Me
-
-* GitHub: @Karthhikk18
-* LinkedIn: https://www.linkedin.com/in/karthik-pedavegi-61b96a361
-
-⸻
-
-Learn → Build → Break → Debug → Improve
