@@ -1,51 +1,59 @@
 # Karthik Pedavegi
 
-**AI Software Engineering · Backend Systems · Generative AI**
+**Computer Science student | Python, C++, backend development and applied AI**
 
-Computer Science and Engineering (AI) student at Parul University, building software projects across backend engineering and applied AI. Interested in designing reliable APIs, document-intelligence workflows, and systems that coordinate AI-powered tasks.
+I am a Computer Science and Engineering student at Parul University. I build projects to get better at backend development, working with data, and applying machine learning and language models to practical problems.
 
-## Engineering focus
+Most of my work so far has involved Python APIs, React interfaces, document processing, and experiments with workflow automation. I am currently improving my foundations in data structures, algorithms, databases, operating systems, and software design.
 
-- **Backend:** Python, FastAPI, REST APIs, Node.js, Express
-- **AI applications:** LLM integration, retrieval-augmented generation (RAG), OCR, document processing, AI agents
-- **Frontend:** React, TypeScript, JavaScript, Vite
-- **Data and infrastructure:** PostgreSQL, SQLite, Docker, Git, Linux
-- **Computer science:** C++, data structures and algorithms, OOP, DBMS, operating systems, computer networks
+## Technical skills
 
-## Selected projects
+- **Languages:** Python, C++, JavaScript, TypeScript, SQL
+- **Backend:** FastAPI, Flask, Node.js, Express, REST APIs
+- **Frontend:** React, Vite, HTML, CSS, Tailwind CSS
+- **AI and data:** LLM APIs, retrieval-augmented generation (RAG), OCR, document parsing, embeddings, machine learning
+- **Databases:** PostgreSQL, SQLite, MongoDB
+- **Tools:** Git, GitHub, Docker, Linux, VS Code
 
-### [ORKA — Autonomous AI Execution Platform](https://github.com/Karthhikk18/Orka)
-An evolving platform exploring workflow definition, compilation, execution, agent orchestration, memory interfaces, and workflow observability.
+## Projects
 
-**Repository focus:** Python · FastAPI · Workflow DSL · Agent orchestration · Event handling
+### ORKA — workflow execution platform
+[Repository](https://github.com/Karthhikk18/Orka)
 
-### [AI Study Buddy](https://github.com/Karthhikk18/AI-driven-Study--Buddy)
-A learning application with document processing, OCR-related modules, AI chat, retrieval components, and study-oriented frontend pages.
+A work-in-progress project exploring how a user-defined workflow can be compiled, checked, executed, and inspected. The codebase includes a FastAPI service, a workflow DSL and compiler, agent orchestration modules, and memory interfaces.
 
-**Repository focus:** Python · React · TypeScript · OCR · RAG components
+**Stack:** Python, FastAPI, SQLModel, React, workflow DSL
 
-### [API Corner](https://github.com/Karthhikk18/api-corner)
-A React and Express API marketplace with an API directory, authentication, and example endpoints, including simulated public APIs.
+### AI Study Buddy
+[Repository](https://github.com/Karthhikk18/AI-driven-Study--Buddy)
 
-**Repository focus:** React · Node.js · Express · JWT · API design
+A study application I am building around document handling and learning tools. The repository includes file parsing and OCR modules, chat and quiz APIs, retrieval components, and a React/TypeScript interface.
 
-### [AI ROI Performance Analyzer](https://github.com/Karthhikk18/ai_roi-performance-analyzer)
-An early-stage full-stack application with a FastAPI prediction endpoint, ROI calculation, SQLAlchemy persistence, and a React dashboard.
+**Stack:** Python, React, TypeScript, OCR, RAG components
 
-**Repository focus:** Python · FastAPI · SQLAlchemy · React · Data visualization
+### API Corner
+[Repository](https://github.com/Karthhikk18/api-corner)
 
-## Current development priorities
+A small API marketplace and playground built with React and Express. It has an API directory, account login and signup, and sample endpoints for trying request and response flows. Some public endpoints return mock data rather than connecting to live services.
 
-1. Strengthen problem-solving and core computer science fundamentals.
-2. Improve backend API design, validation, persistence, and testing.
-3. Build reliable AI application workflows and document their architecture.
-4. Make projects reproducible through clear setup instructions and automated checks.
+**Stack:** React, Node.js, Express, JWT
 
-## Connect
+### AI ROI Performance Analyzer
+[Repository](https://github.com/Karthhikk18/ai_roi-performance-analyzer)
+
+An early-stage application for recording cost and benefit values and calculating return on investment. It includes a FastAPI backend, SQLAlchemy models, prediction routes, and a React frontend.
+
+**Stack:** Python, FastAPI, SQLAlchemy, React, SQLite
+
+## What I am working on
+
+- Practising data structures and algorithms in C++.
+- Improving Python, SQL, API design, and backend testing.
+- Learning how to build and evaluate retrieval-based applications.
+- Making my projects easier to install, test, and understand.
+
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/karthik-pedavegi-61b96a361)
 - [GitHub](https://github.com/Karthhikk18)
 
----
-
-*Design carefully. Build incrementally. Test what you claim.*
